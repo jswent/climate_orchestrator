@@ -1,0 +1,11 @@
+{
+  "domain": "climate_orchestrator",
+  "name": "Adaptive Climate Orchestrator",
+  "version": "0.1.0",
+  "documentation": "https://github.com/example/climate_orchestrator",
+  "codeowners": ["@jswent"],
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "after_dependencies": ["weather", "sun"],
+  "requirements": []
+}

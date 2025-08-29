@@ -1,0 +1,59 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adaptive Climate Orchestrator",
+        "description": "Create the controller. Options (zones, profiles) can be edited after setup.",
+        "data": {
+          "weather_entity_id": "Weather entity",
+          "forecast_horizon_hours": "Forecast horizon (hours)",
+          "forecast_refresh_seconds": "Forecast refresh (seconds)",
+          "control_tick_seconds": "Control tick (seconds)",
+          "deadband_default": "Default deadband (°)",
+          "min_on_minutes": "Minimum on time (minutes)",
+          "min_off_minutes": "Minimum off time (minutes)",
+          "mode_switch_lockout_hours": "Mode switch lockout (hours)",
+          "max_concurrent_active": "Max concurrent active zones",
+          "stagger_seconds": "Stagger start seconds",
+          "precool_cap": "Pre-cool cap (°)",
+          "preheat_cap": "Pre-heat cap (°)",
+          "k1": "k1 coefficient",
+          "k2": "k2 coefficient",
+          "k3": "k3 coefficient",
+          "shadow_mode": "Shadow mode (compute only)",
+          "profiles": "Profiles (mapping)",
+          "zones": "Zones (mapping)",
+          "house_mode_deltas": "House mode deltas"
+        }
+      }
+    },
+    "options": {
+      "step": {
+        "basic": {
+          "title": "Adaptive Climate Orchestrator Options",
+          "data": {
+            "weather_entity_id": "Weather entity",
+            "forecast_horizon_hours": "Forecast horizon (hours)",
+            "forecast_refresh_seconds": "Forecast refresh (seconds)",
+            "control_tick_seconds": "Control tick (seconds)",
+            "deadband_default": "Default deadband (°)",
+            "min_on_minutes": "Minimum on time (minutes)",
+            "min_off_minutes": "Minimum off time (minutes)",
+            "mode_switch_lockout_hours": "Mode switch lockout (hours)",
+            "max_concurrent_active": "Max concurrent active zones",
+            "stagger_seconds": "Stagger start seconds",
+            "precool_cap": "Pre-cool cap (°)",
+            "preheat_cap": "Pre-heat cap (°)",
+            "k1": "k1 coefficient",
+            "k2": "k2 coefficient",
+            "k3": "k3 coefficient",
+            "shadow_mode": "Shadow mode (compute only)",
+            "profiles": "Profiles (mapping)",
+            "zones": "Zones (mapping)",
+            "house_mode_deltas": "House mode deltas"
+          }
+        }
+      }
+    }
+  }
+}

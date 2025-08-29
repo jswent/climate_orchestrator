@@ -1,0 +1,114 @@
+set_global_mode:
+  name: Set Global House Mode
+  description: Set the house mode (Home/Guest/Away/Shoulder).
+  fields:
+    mode:
+      required: true
+      example: home
+      selector:
+        select:
+          options:
+            - home
+            - guest
+            - away
+            - shoulder
+
+set_zone_profile:
+  name: Set Zone Profile
+  description: Select a profile name for a zone.
+  fields:
+    zone_id:
+      required: true
+      example: living
+      selector:
+        text:
+    profile:
+      required: true
+      example: default
+      selector:
+        text:
+
+set_zone_offset:
+  name: Set Zone Offset
+  description: Apply a static temperature offset to a zone.
+  fields:
+    zone_id:
+      required: true
+      selector:
+        text:
+    offset:
+      required: true
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: 0.1
+          mode: box
+
+set_zone_override:
+  name: Set Zone Override
+  description: Temporary override for a zone (mode/temp/profile) with TTL.
+  fields:
+    zone_id:
+      required: true
+      selector:
+        text:
+    mode:
+      required: false
+      selector:
+        select:
+          options:
+            - heat
+            - cool
+    temperature:
+      required: false
+      selector:
+        number:
+          min: 5
+          max: 35
+          step: 0.5
+          mode: box
+    profile:
+      required: false
+      selector:
+        text:
+    duration:
+      required: false
+      example: 3h
+      selector:
+        text:
+    hold_until_next_block:
+      required: false
+      selector:
+        boolean:
+
+clear_zone_override:
+  name: Clear Zone Override
+  fields:
+    zone_id:
+      required: true
+      selector:
+        text:
+
+pause:
+  name: Pause Controller
+  description: Pause a zone or the whole orchestrator for a duration.
+  fields:
+    zone_id:
+      required: false
+      selector:
+        text:
+    duration:
+      required: false
+      example: 90m
+      selector:
+        text:
+
+get_status:
+  name: Get Status
+  description: Return diagnostic JSON snapshot. Use "Return Response" in developer tools.
+  fields:
+    zone_id:
+      required: false
+      selector:
+        text:
